@@ -1,0 +1,416 @@
+[
+  {
+    "slug": "hip-replacement",
+    "title": "Hip Replacement",
+    "shortTitle": "Hip Replacement",
+    "featuredOnHome": true,
+    "homeOrder": 1,
+    "cardSummary": "Primary total hip replacement, dual mobility arthroplasty, and hip reconstruction tailored to restore pain-free mobility.",
+    "image": "/images/specialties/hip-replacement.jpg",
+    "imageCaption": "Clinical evaluation and preoperative templating for primary total hip arthroplasty.",
+    "intro": "Hip replacement (total hip arthroplasty) replaces damaged articular cartilage and bone of the hip joint with prosthetic components designed to restore smooth, stable movement. Treatment selection depends on patient age, bone quality, hip anatomy, and functional demands.",
+    "symptoms": [
+      "Persistent groin, thigh, or buttock pain aggravated by walking or standing",
+      "Stiffness limiting daily tasks such as putting on shoes, sitting cross-legged, or climbing stairs",
+      "Progressive limp or perceived shortening of the affected leg",
+      "Pain disrupting sleep despite conservative physiotherapy or analgesics"
+    ],
+    "causes": [
+      "Avascular necrosis (osteonecrosis) of the femoral head",
+      "Primary or post-traumatic osteoarthritis of the hip",
+      "Inflammatory arthritis such as rheumatoid arthritis or ankylosing spondylitis",
+      "Displaced femoral neck fractures and sequelae of childhood hip disorders"
+    ],
+    "diagnosis": [
+      "Detailed clinical gait, range-of-motion, and limb-length assessment",
+      "Standardised weight-bearing anteroposterior pelvis and lateral hip radiographs",
+      "MRI or CT imaging in early-stage avascular necrosis or complex acetabular anatomy",
+      "Preoperative digital templating for implant sizing, offset, and stability planning"
+    ],
+    "treatmentOptions": [
+      "Non-surgical optimisation in early disease (targeted physiotherapy, activity modification, weight management, and medical symptom control)",
+      "Primary Cemented or Uncemented Total Hip Arthroplasty selected according to femoral bone morphology",
+      "Primary Dual Mobility Total Hip Replacement in patients at higher risk of instability or selected intracapsular fractures",
+      "Bipolar Hemiarthroplasty when clinically appropriate in frail elderly femoral neck fracture patients"
+    ],
+    "recovery": "Most patients begin supervised standing and assisted walking within 24 to 48 hours after surgery, guided by physiotherapy protocols. Gradual progression from walking aids to independent ambulation occurs over several weeks, with individual recovery timelines varying by pre-operative fitness and bone quality.",
+    "faqs": [
+      {
+        "q": "What is a dual mobility hip replacement?",
+        "a": "A dual mobility construct uses an additional mobile polyethylene bearing between the femoral head and acetabular shell, increasing the effective head size and range of motion prior to impingement to reduce dislocation risk in selected patients."
+      },
+      {
+        "q": "When is surgery considered instead of medication?",
+        "a": "Surgery is generally discussed when structural joint damage is confirmed on imaging and pain or stiffness continues to restrict everyday mobility despite structured non-operative care."
+      },
+      {
+        "q": "How long does hospital stay typically last?",
+        "a": "Hospital duration depends on medical stability, wound healing, and early physiotherapy milestones, typically spanning a few days under inpatient monitoring."
+      }
+    ]
+  },
+  {
+    "slug": "knee-replacement",
+    "title": "Knee Replacement",
+    "shortTitle": "Knee Replacement",
+    "featuredOnHome": true,
+    "homeOrder": 2,
+    "cardSummary": "Primary unrestricted kinematic total knee replacement and unicondylar mobile-bearing arthroplasty for end-stage knee arthritis.",
+    "image": "/images/specialties/knee-replacement.jpg",
+    "imageCaption": "Patient-specific alignment planning for kinematic and unicompartmental knee arthroplasty.",
+    "intro": "Knee replacement relieves debilitating joint pain caused by severe cartilage loss while aiming to preserve natural knee kinematics and stability. Depending on which compartments of the knee are affected, options range from partial (unicondylar) resurfacing to total knee arthroplasty.",
+    "symptoms": [
+      "Deep aching pain around the inner, outer, or front of the knee during weight-bearing",
+      "Progressive bow-leg (varus) or knock-knee (valgus) deformity",
+      "Morning stiffness, joint swelling, and crepitus with bending",
+      "Reduced walking distance and difficulty rising from chairs or using stairs"
+    ],
+    "causes": [
+      "Primary osteoarthritis of the knee joint",
+      "Post-traumatic arthritis following tibial plateau or distal femoral fractures",
+      "Inflammatory joint disease affecting articular cartilage",
+      "Isolated single-compartment degeneration with intact cruciate ligaments"
+    ],
+    "diagnosis": [
+      "Clinical evaluation of ligamentous stability, deformity correctability, and patellar tracking",
+      "Standing anteroposterior, lateral, skyline, and full-length scanogram X-rays",
+      "CPAK (Coronal Plane Alignment of the Knee) phenotype and sagittal slope analysis",
+      "Medical fitness screening prior to surgical planning"
+    ],
+    "treatmentOptions": [
+      "Structured conservative care for mild-to-moderate osteoarthritis (quadriceps strengthening, offloading braces, lifestyle modification)",
+      "Primary Unrestricted Kinematic Total Knee Replacement respecting constitutional limb alignment",
+      "Unicondylar Mobile Bearing Knee Replacement for isolated anteromedial osteoarthritis with intact ligaments",
+      "High Tibial Osteotomy (HTO) in carefully selected younger active patients with unicompartmental overload"
+    ],
+    "recovery": "Early knee bending exercises and assisted walking typically commence on the first post-operative day. Outpatient physiotherapy over 6 to 12 weeks focuses on quadriceps strength, full extension, and safe stair navigation, though swelling and stamina continue improving over several months.",
+    "faqs": [
+      {
+        "q": "What is Unrestricted Kinematic Knee Replacement?",
+        "a": "Kinematic alignment aims to resurface the femur and tibia in a way that restores the patient's pre-arthritic joint line orientation and natural ligament tension rather than forcing every knee into a single neutral mechanical angle."
+      },
+      {
+        "q": "Who is a candidate for Unicondylar (Partial) Knee Replacement?",
+        "a": "Patients whose arthritis is confined to a single knee compartment with preserved anterior cruciate ligament integrity and correctable alignment may be evaluated for unicondylar mobile-bearing replacement."
+      },
+      {
+        "q": "Can both knees be assessed together?",
+        "a": "Yes. Both clinical symptoms and full-length standing radiographs are reviewed to decide whether non-surgical care, staged surgery, or single-sitting intervention is safer for your overall medical profile."
+      }
+    ]
+  },
+  {
+    "slug": "revision-joint-replacement",
+    "title": "Revision Joint Replacement",
+    "shortTitle": "Revision Joint Replacement",
+    "featuredOnHome": true,
+    "homeOrder": 3,
+    "cardSummary": "Complex revision hip and knee arthroplasty for implant loosening, instability, wear, bone loss, and periprosthetic fractures.",
+    "image": "/images/specialties/revision-joint-replacement.jpg",
+    "imageCaption": "Preoperative planning for complex revision hip and knee reconstruction.",
+    "intro": "Revision joint replacement addresses a previously replaced hip or knee that has become painful, unstable, loose, worn, or fractured around the implant. Revision surgery requires thorough diagnostic workup to identify the exact mode of failure before reconstructing bone stock and joint stability.",
+    "symptoms": [
+      "New or worsening pain in a previously well-functioning hip or knee replacement",
+      "Sensation of joint giving way, recurrent dislocation, or mechanical clicking",
+      "Progressive stiffness, swelling, or inability to bear weight",
+      "Acute pain following a fall around an existing prosthesis"
+    ],
+    "causes": [
+      "Aseptic loosening of femoral, acetabular, or tibial components",
+      "Polyethylene liner wear and osteolysis (bone loss around the implant)",
+      "Recurrent prosthetic instability or malalignment",
+      "Periprosthetic fractures around hip or knee implants",
+      "Low-grade or overt prosthetic joint infection (excluded systematically before any revision)"
+    ],
+    "diagnosis": [
+      "Serial radiographs compared against prior post-operative films to detect loosening or migration",
+      "Inflammatory blood markers (ESR, CRP) and image-guided joint aspiration to rule out infection",
+      "CT scans with metal artefact reduction to map bone defects and component version",
+      "Structured bone-defect classification and revision implant templating"
+    ],
+    "treatmentOptions": [
+      "Targeted component revision (e.g., liner/head exchange or single-component revision when fixation is intact)",
+      "Complex acetabular and femoral revision using augments, cages, or modular revision stems",
+      "Constrained or hinged knee revision constructs with stems and metaphyseal cones/sleeves for severe bone loss",
+      "Periprosthetic fracture fixation (plating, dual constructs, or long-stem revision arthroplasty)"
+    ],
+    "recovery": "Recovery after revision arthroplasty is typically more gradual than after primary joint replacement because bone grafts, extended stems, or soft-tissue reconstruction may require protected weight-bearing initially. Physiotherapy is individualised based on intraoperative stability and bone healing.",
+    "faqs": [
+      {
+        "q": "Why is ruling out infection mandatory before revision surgery?",
+        "a": "An unrecognised low-grade infection can cause a newly revised implant to fail early. Blood tests, joint fluid cell count, and cultures help determine whether a single-stage or two-stage strategy is required."
+      },
+      {
+        "q": "Is revision surgery always a complete replacement of all parts?",
+        "a": "Not always. Depending on component stability, wear pattern, and alignment, either selective modular parts or the entire prosthesis may be revised."
+      }
+    ]
+  },
+  {
+    "slug": "complex-trauma",
+    "title": "Complex Trauma",
+    "shortTitle": "Complex Trauma & Fracture Surgery",
+    "featuredOnHome": true,
+    "homeOrder": 4,
+    "cardSummary": "Surgical reconstruction of peri-articular fractures, polytrauma, periprosthetic fractures, non-unions, and limb reconstruction.",
+    "image": "/images/specialties/complex-trauma.jpg",
+    "imageCaption": "Advanced internal fixation and peri-articular reconstruction in complex orthopaedic trauma.",
+    "intro": "Complex orthopaedic trauma encompasses high-energy injuries involving multiple fractures, shattered joint surfaces (intra-articular comminution), bone defects, failed prior fixations (non-union or malunion), and fractures occurring around joint replacements.",
+    "symptoms": [
+      "Severe limb deformity, swelling, and inability to bear weight after major trauma or falls",
+      "Persistent pain, instability, or lack of healing months after an earlier fracture surgery",
+      "Open wounds or compromised skin around a broken bone",
+      "Pain around a hip or knee replacement after injury"
+    ],
+    "causes": [
+      "High-velocity road traffic accidents and industrial injuries",
+      "Falls from height causing complex tibial plateau, pilon, distal femur, or elbow fractures",
+      "Osteoporotic fragility fractures in older adults",
+      "Biological or mechanical failure of previous fracture fixation"
+    ],
+    "diagnosis": [
+      "ATLS-guided trauma resuscitation and neurovascular assessment",
+      "Multi-view radiographs and 3D CT reconstruction for intra-articular fracture mapping",
+      "Infection screening in non-unions and revision trauma cases",
+      "Staged soft-tissue evaluation prior to definitive internal fixation"
+    ],
+    "treatmentOptions": [
+      "Dual fixation with Unitized Nail–Plate Construct (NPC) for complex and atypical femur fractures",
+      "Minimally invasive plate osteosynthesis (MIPO) preserving fracture biology",
+      "PFNA2 cephalomedullary nailing for unstable intertrochanteric femur fractures",
+      "Ilizarov ring fixator and bone transport / deformity correction for complex non-unions and bone loss",
+      "Periprosthetic fracture fixation around hip and knee arthroplasties"
+    ],
+    "recovery": "Rehabilitation balances protecting the fracture fixation with early joint mobilisation to avoid stiffness. Weight-bearing progression is guided by follow-up X-rays confirming progressive callus formation and bone union.",
+    "faqs": [
+      {
+        "q": "What is a Unitized Nail–Plate Construct?",
+        "a": "In selected complex or atypical femur fractures where a single implant may face excessive mechanical stress, linking an intramedullary nail with a lateral locking plate distributes load across the bone to support early stability and healing."
+      },
+      {
+        "q": "Can fractures that failed to heal after previous surgery still be treated?",
+        "a": "Yes. Non-unions are evaluated for mechanical instability, infection, or biological deficit, and managed through revision fixation, bone grafting, or Ilizarov reconstruction."
+      }
+    ]
+  },
+  {
+    "slug": "fracture-management",
+    "title": "Fracture Management",
+    "shortTitle": "Fracture Management",
+    "featuredOnHome": false,
+    "homeOrder": 7,
+    "cardSummary": "Evidence-based operative and non-operative care for upper limb, lower limb, geriatric, and paediatric fractures.",
+    "image": "/images/specialties/fracture-management.jpg",
+    "imageCaption": "AO Trauma principle-based fracture reduction, fixation, and functional rehabilitation.",
+    "intro": "Not every fracture requires surgery. Effective fracture management begins with accurate anatomical assessment to determine whether careful immobilisation or precise surgical fixation will achieve the most reliable functional outcome.",
+    "symptoms": [
+      "Acute pain, localised tenderness, bruising, and swelling after an injury",
+      "Visible deformity or inability to move or load the limb",
+      "Painful crepitus or restricted motion in adjacent joints"
+    ],
+    "causes": [
+      "Sporting injuries, domestic falls, and road traffic incidents",
+      "Low-energy falls in older patients with osteoporosis",
+      "Stress injuries in repetitive loading"
+    ],
+    "diagnosis": [
+      "Focused clinical examination including skin, tendon, and neurovascular checks",
+      "Orthogonal X-rays of the injured bone and adjacent joints",
+      "CT scanning for subtle or intra-articular fracture extensions"
+    ],
+    "treatmentOptions": [
+      "Non-operative care with functional bracing, casts, or slings when alignment is acceptable (e.g., selected midshaft clavicle or stable fractures)",
+      "Intramedullary nailing for long-bone diaphyseal fractures",
+      "Anterior bridge plating (MIPO) and anatomical locking plating for humeral, forearm, and peri-articular fractures",
+      "Geriatric fracture fixation designed for early mobilisation"
+    ],
+    "recovery": "Healing timelines depend on bone location, patient age, smoking status, and fracture severity. Structured physiotherapy prevents joint stiffness while bone consolidation progresses.",
+    "faqs": [
+      {
+        "q": "Does a collarbone (clavicle) fracture always need surgery?",
+        "a": "Many midshaft clavicle fractures heal reliably with a broad arm sling or brace. Surgery is typically discussed for significant shortening, skin tenting, neurovascular compromise, or specific high-demand indications."
+      },
+      {
+        "q": "Why is early mobilisation emphasised in geriatric fractures?",
+        "a": "Prolonged bed rest in older adults increases risks of chest infection, clots, and muscle loss; stable fixation enables earlier sitting and assisted walking."
+      }
+    ]
+  },
+  {
+    "slug": "pelvi-acetabular-surgery",
+    "title": "Pelvi-Acetabular Surgery",
+    "shortTitle": "Pelvi-Acetabular Surgery",
+    "featuredOnHome": true,
+    "homeOrder": 5,
+    "cardSummary": "Specialised surgical reconstruction of pelvic ring injuries and acetabular (hip socket) fractures.",
+    "image": "/images/specialties/pelvi-acetabular.jpg",
+    "imageCaption": "3D CT mapping and surgical fixation planning for acetabular and pelvic ring fractures.",
+    "intro": "Pelvic ring and acetabular (hip socket) fractures are among the most demanding injuries in orthopaedic trauma, often resulting from high-energy collisions or falls. Accurate restoration of the hip socket surface and pelvic stability is vital for long-term walking ability and hip joint preservation.",
+    "symptoms": [
+      "Severe hip, groin, or lower pelvic pain following high-energy trauma",
+      "Inability to stand or lift the leg on the affected side",
+      "Haemodynamic instability or associated multi-system injuries in acute pelvic trauma"
+    ],
+    "causes": [
+      "Motor vehicle collisions and pedestrian trauma",
+      "Falls from significant height",
+      "Low-energy fragility fractures of the pelvis in osteoporotic elderly patients"
+    ],
+    "diagnosis": [
+      "Judet oblique radiographs and pelvic inlet/outlet X-ray views",
+      "Thin-slice CT scan with 3D surface-rendered pelvic reconstruction",
+      "Careful neurological assessment (especially sciatic and lumbosacral plexus function)"
+    ],
+    "treatmentOptions": [
+      "Emergency pelvic stabilisation and ATLS-protocol trauma coordination when required",
+      "Non-operative protected weight-bearing for minimally displaced or stable pelvic fractures",
+      "Open reduction and internal fixation (ORIF) of displaced acetabular columns and walls via anterior or posterior approaches",
+      "Percutaneous sacroiliac and pelvic column screw fixation in suitable fracture patterns"
+    ],
+    "recovery": "Because the acetabulum bears body weight across the hip joint, a period of non-weight-bearing or toe-touch walking is usually advised for 6 to 12 weeks while bone heals, paired with gentle early range-of-motion exercises.",
+    "faqs": [
+      {
+        "q": "Why are 3D CT scans important for acetabular fractures?",
+        "a": "The hip socket sits deep in the pelvis with overlapping bone columns; 3D CT defines fracture displacement and articular fragments precisely so the safest surgical approach can be chosen."
+      },
+      {
+        "q": "Can post-traumatic hip arthritis develop later?",
+        "a": "Even with anatomical reconstruction, severe initial cartilage impact can lead to later joint wear; if arthritis develops years later, total hip replacement remains a reliable reconstructive option."
+      }
+    ]
+  },
+  {
+    "slug": "avn",
+    "title": "Avascular Necrosis (AVN) of Hip",
+    "shortTitle": "AVN",
+    "featuredOnHome": false,
+    "homeOrder": 8,
+    "cardSummary": "Stage-specific management of femoral head osteonecrosis from early joint preservation to total hip arthroplasty.",
+    "image": "/images/specialties/avn.jpg",
+    "imageCaption": "MRI staging and joint-preserving vs arthroplasty decision-making in femoral head AVN.",
+    "intro": "Avascular necrosis (AVN), or osteonecrosis of the femoral head, occurs when blood supply to the ball of the hip joint is compromised, causing bone cells to weaken and eventually risk subchondral collapse. Early detection allows consideration of joint-preserving procedures, whereas advanced collapse is effectively treated with total hip replacement.",
+    "symptoms": [
+      "Deep, dull ache in the groin radiating to the front of the thigh or buttock",
+      "Pain triggered by weight-bearing, squatting, or sitting cross-legged",
+      "Gradual loss of internal rotation and abduction of the hip",
+      "Bilateral symptoms (AVN frequently affects both hips at different stages)"
+    ],
+    "causes": [
+      "Prior prolonged or high-dose corticosteroid therapy",
+      "Excessive alcohol intake",
+      "Previous hip dislocation or femoral neck fracture",
+      "Haematological conditions (such as sickle cell disease) or idiopathic presentation"
+    ],
+    "diagnosis": [
+      "Clinical hip examination assessing irritability and rotational limitation",
+      "Anteroposterior and frog-leg lateral radiographs of both hips",
+      "MRI of the pelvis and both hips—essential for detecting pre-collapse early-stage AVN"
+    ],
+    "treatmentOptions": [
+      "Stage-guided medical management and protected offloading in early selected cases",
+      "Joint-preserving procedures such as core decompression (with or without bone grafting) prior to femoral head collapse",
+      "Primary Total Hip Arthroplasty (including uncemented or dual mobility options) once femoral head collapse or secondary arthritis has occurred"
+    ],
+    "recovery": "Recovery depends on the stage treated: joint-preserving procedures involve temporary crutch protection to allow bone remodelling, whereas total hip replacement permits rapid mobilisation under physiotherapy supervision.",
+    "faqs": [
+      {
+        "q": "Should both hips be checked if only one hurts?",
+        "a": "Yes. Because non-traumatic AVN is frequently bilateral, MRI evaluation typically images both hips so silent early involvement on the opposite side is not missed."
+      },
+      {
+        "q": "Can advanced collapsed AVN be reversed without replacement?",
+        "a": "Once the spherical contour of the femoral head has collapsed significantly and secondary joint arthritis is present, joint-preserving drilling rarely restores smooth joint mechanics, and total hip replacement provides more predictable pain relief."
+      }
+    ]
+  },
+  {
+    "slug": "foot-and-ankle-disorders",
+    "title": "Foot & Ankle Disorders",
+    "shortTitle": "Foot & Ankle Disorders",
+    "featuredOnHome": false,
+    "homeOrder": 9,
+    "cardSummary": "Management of complex ankle and calcaneal fractures, post-traumatic deformities, tendon injuries, and diabetic foot complications.",
+    "image": "/images/specialties/foot-and-ankle.jpg",
+    "imageCaption": "Anatomical evaluation and reconstructive management of foot and ankle trauma and deformities.",
+    "intro": "The foot and ankle absorb several times body weight with every step. Trauma, ligamentous instability, degenerative arthritis, infections, and diabetic foot pathology can profoundly impair balance and independent walking.",
+    "symptoms": [
+      "Pain, swelling, or instability over the ankle joint, heel, or midfoot",
+      "Persistent stiffness or deformity following ankle or calcaneal fractures",
+      "Recurrent ankle sprains or tendon pain (Achilles / peroneal)",
+      "Non-healing foot ulcers or bone/joint infection in diabetic patients"
+    ],
+    "causes": [
+      "Twisting ankle injuries, pilon fractures, talus and calcaneus trauma",
+      "Post-traumatic subtalar or ankle arthritis",
+      "Peripheral neuropathy and microvascular compromise in diabetes",
+      "Infective osteomyelitis or tuberculous involvement of foot bones"
+    ],
+    "diagnosis": [
+      "Weight-bearing foot and ankle radiographic views",
+      "CT imaging for complex hindfoot and intra-articular ankle fractures",
+      "MRI and microbiological evaluation when infection or soft-tissue pathology is suspected"
+    ],
+    "treatmentOptions": [
+      "Structured bracing, offloading footwear, and targeted physiotherapy",
+      "Anatomical fixation of malleolar, pilon, and hindfoot fractures",
+      "Evidence-based diabetic foot ulcer dressing protocols, offloading, and surgical debridement",
+      "Arthrodesis or deformity correction for severe post-traumatic foot/ankle arthritis"
+    ],
+    "recovery": "Foot and ankle tissues are sensitive to swelling; limb elevation, meticulous wound care, and gradual weight-bearing progression are essential parts of rehabilitation.",
+    "faqs": [
+      {
+        "q": "Why do ankle fractures require precise realignment?",
+        "a": "Even a small shift in the talus within the ankle mortise changes joint contact pressures substantially, increasing the risk of premature ankle arthritis."
+      },
+      {
+        "q": "How are diabetic foot ulcers approached?",
+        "a": "Management combines blood-sugar optimisation, infection control, appropriate evidence-based dressings, and pressure offloading to protect healing tissue."
+      }
+    ]
+  },
+  {
+    "slug": "prosthetic-joint-infection",
+    "title": "Prosthetic Joint Infection",
+    "shortTitle": "Prosthetic Joint Infection",
+    "featuredOnHome": true,
+    "homeOrder": 6,
+    "cardSummary": "Systematic diagnosis and two-stage revision arthroplasty for infected hip and knee replacements and fracture-related infections.",
+    "image": "/images/specialties/prosthetic-joint-infection.jpg",
+    "imageCaption": "Multidisciplinary protocol for two-stage revision in prosthetic joint and fracture-related infections.",
+    "intro": "Prosthetic Joint Infection (PJI) is a serious complication following joint replacement in which bacteria form a biofilm on the implant surface. Successful eradication requires accurate microbiological diagnosis, thorough surgical debridement, targeted antibiotic therapy, and staged joint reconstruction.",
+    "symptoms": [
+      "Persistent or worsening pain in a replaced hip or knee",
+      "Warmth, redness, persistent swelling, or wound drainage",
+      "Presence of a draining sinus tract near the surgical scar",
+      "Systemic fever or unexplained elevation in inflammatory markers"
+    ],
+    "causes": [
+      "Early postoperative bacterial contamination",
+      "Haematogenous spread from distant infections (dental, urinary, skin, or respiratory)",
+      "Fracture-related infections (FRI) involving internal fixation hardware"
+    ],
+    "diagnosis": [
+      "Inflammatory laboratory panel (ESR, CRP, complete blood count)",
+      "Sterile joint aspiration prior to starting antibiotics for synovial cell count and prolonged cultures",
+      "Radiographic evaluation for peri-implant loosening or bone resorption",
+      "Intraoperative deep tissue sampling for definitive microbiology"
+    ],
+    "treatmentOptions": [
+      "DAIR (Debridement, Antibiotics, and Implant Retention) only in strictly selected acute early infections with stable implants",
+      "Two-Stage Revision Arthroplasty for chronic PJI of hip and knee: Stage 1 involves implant removal, radical debridement, and antibiotic-loaded cement spacer; Stage 2 involves re-implantation once infection clears",
+      "Targeted pathogen-specific intravenous and oral antibiotic therapy coordinated with infectious disease protocols",
+      "Surgical management of fracture-related infections (FRI) with debridement, dead-space management, and stable fixation"
+    ],
+    "recovery": "Between Stage 1 and Stage 2 of a two-stage revision, patients receive targeted antibiotics and monitored mobility with a spacer until inflammatory markers normalise and clinical healing is confirmed before definitive joint reconstruction.",
+    "faqs": [
+      {
+        "q": "Why should antibiotics NOT be started blindly before joint aspiration?",
+        "a": "Taking oral antibiotics before obtaining joint fluid or deep tissue samples can mask bacterial growth, making it harder to identify the exact organism and select effective targeted therapy."
+      },
+      {
+        "q": "What happens during a two-stage revision?",
+        "a": "In the first stage, the infected prosthesis and biofilm are removed and an antibiotic-eluting cement spacer maintains limb length and comfort while infection is treated. Once blood tests and clinical signs confirm eradication, a new revision prosthesis is implanted in the second stage."
+      }
+    ]
+  }
+]

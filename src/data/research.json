@@ -1,0 +1,150 @@
+{
+  "dissertation": {
+    "degree": "MS Orthopaedics",
+    "institution": "Grant Government Medical College & Sir J. J. Group of Hospitals, Mumbai (MUHS)",
+    "title": "Radiological and functional outcome of anterior bridge plating with minimally invasive plate osteosynthesis technique versus posterior plating for humerus diaphyseal fractures in adults."
+  },
+  "ongoingResearch": [
+    {
+      "id": 1,
+      "title": "Impact of Unrestricted Kinematic TKR on CPAK Knee phenotypes: A study of 115 knees",
+      "area": "Knee Arthroplasty & Alignment",
+      "status": "Ongoing Clinical Study"
+    },
+    {
+      "id": 2,
+      "title": "Axial and Sagittal alignment of knees in healthy Indian population using X-ray to 3D bone models – CPAK classification in Indian scenario and relation with sagittal slope: A study of 200 knees",
+      "area": "Knee Biomechanics & Population Morphometry",
+      "status": "Ongoing Clinical Study"
+    },
+    {
+      "id": 3,
+      "title": "Dual Fixation Using a Unitized Nail-Plate Construct for Complex Femur Fractures – A Retrospective Analysis of 36 Patients",
+      "area": "Complex Femoral Trauma",
+      "status": "In Publication"
+    },
+    {
+      "id": 4,
+      "title": "Terrible triad of elbow: One strategy fits all? – A retrospective study of 14 cases with a minimum 2-year follow-up",
+      "area": "Upper Limb Trauma",
+      "status": "Clinical Outcome Analysis"
+    }
+  ],
+  "conferencePresentations": [
+    {
+      "id": 1,
+      "title": "Does knee CPAK phenotype change after Unrestricted Kinematic TKR: A radiological study of 100 patients",
+      "conference": "ISHKS (Indian Society of Hip and Knee Surgeons)",
+      "year": 2025,
+      "location": "Mumbai, India",
+      "scope": "National"
+    },
+    {
+      "id": 2,
+      "title": "Dual fixation with Unitised Nail-Plate construct for Complex Femur Fractures: A retrospective analysis of 36 patients",
+      "conference": "Western Indian Regional Orthopaedic Conference (WIROC)",
+      "year": 2024,
+      "location": "Mumbai, India",
+      "scope": "Regional"
+    },
+    {
+      "id": 3,
+      "title": "Are Kinematically aligned knees better than mechanically aligned knees? - An outcome study in the Indian Population",
+      "conference": "Indian Society of Hip and Knee Surgeons (ISHKS) Conference",
+      "year": 2024,
+      "location": "Kolkata, India",
+      "scope": "National"
+    },
+    {
+      "id": 4,
+      "title": "Antero-posterior offset in Total Knee Arthroplasty - A simple guide to get the tibio-femoral sagittal plane relation right every time!",
+      "conference": "Indian Society of Hip and Knee Surgeons (ISHKS) Conference",
+      "year": 2024,
+      "location": "Kolkata, India",
+      "scope": "National"
+    },
+    {
+      "id": 5,
+      "title": "Terrible Triad Of Elbow - One strategy fits all? Our experience with a series of 14 cases",
+      "conference": "Western Indian Regional Orthopaedic Conference (WIROC)",
+      "year": 2023,
+      "location": "Mumbai, India",
+      "scope": "Regional"
+    },
+    {
+      "id": 6,
+      "title": "Titanium elastic nailing (TENS) with two-level wedge osteotomy for the management of monostotic fibrous dysplasia (FD) of tibia in a 6-year-old male patient",
+      "conference": "International Society of Orthopaedic Surgery and Traumatology (SICOT)",
+      "year": 2021,
+      "location": "Budapest, Hungary",
+      "scope": "International"
+    },
+    {
+      "id": 7,
+      "title": "Primary Total Hip Replacement for neck of femur fracture non-union in a case of below-knee amputation with distal femur shaft non-union",
+      "conference": "International Society of Orthopaedic Surgery and Traumatology (SICOT)",
+      "year": 2021,
+      "location": "Budapest, Hungary",
+      "scope": "International"
+    },
+    {
+      "id": 8,
+      "title": "Comparison of Locking Compression Plating vs Retrograde Intramedullary Nailing in distal femur extra-articular fractures",
+      "conference": "Western Indian Regional Orthopaedic Conference (WIROC)",
+      "year": 2020,
+      "location": "Mumbai, India",
+      "scope": "Regional"
+    },
+    {
+      "id": 9,
+      "title": "Prophylactic fixation of fibrous dysplasia of proximal femur in a case of McCune Albright syndrome",
+      "conference": "Indian Orthopaedic Association Conference (IOACON)",
+      "year": 2021,
+      "location": "Goa, India",
+      "scope": "National"
+    },
+    {
+      "id": 10,
+      "title": "Cemented vs Uncemented bipolar hemiarthroplasty in neck of femur fractures in elderly population",
+      "conference": "Indian Orthopaedic Association Conference (IOACON)",
+      "year": 2021,
+      "location": "Goa, India",
+      "scope": "National"
+    },
+    {
+      "id": 11,
+      "title": "Conservative management of middle third clavicle fractures: Broad arm sling versus figure of eight brace",
+      "conference": "Indian Orthopaedic Association Conference (IOACON)",
+      "year": 2021,
+      "location": "Goa, India",
+      "scope": "National"
+    }
+  ],
+  "academicActivities": [
+    { "title": "J&J Medtech Advanced Nailing Course", "location": "Bangalore, India", "year": "Oct 2025", "role": "Participant" },
+    { "title": "AO Trauma Masters Course – Management of Pelvi-Acetabular Fractures", "location": "India", "year": "2024", "role": "Participant" },
+    { "title": "AO Trauma – Basic Principles of Fracture Management", "location": "Mumbai", "year": "2024", "role": "Table Faculty" },
+    { "title": "ATLS Provider Course for Doctors", "location": "India", "year": "2024", "role": "Certified Provider" },
+    { "title": "AO Advanced Principles of Fracture Management", "location": "Mumbai", "year": "2023", "role": "Table Faculty" },
+    { "title": "AO Recon Course – Principles of Total Hip and Knee Arthroplasty", "location": "India", "year": "2022", "role": "Participant" },
+    { "title": "AO Trauma – Basic Principles of Fracture Management", "location": "India", "year": "2022", "role": "Participant" },
+    { "title": "AO Trauma – Advanced Principles of Fracture Management", "location": "India", "year": "2022", "role": "Participant" },
+    { "title": "DePuy Synthes Spotlight Complex Trauma Fractures of Lower Limb", "location": "India", "year": "2022", "role": "Participant" },
+    { "title": "DePuy Synthes Spotlight Femur, Humerus and Tibia Fracture Course", "location": "India", "year": "2022", "role": "Participant" },
+    { "title": "Bombay Orthopaedic Society Biomechanics Course", "location": "Mumbai", "year": "2022", "role": "Participant" },
+    { "title": "Bombay Orthopaedic Society Basic Fracture Fixation Course", "location": "Mumbai", "year": "2022", "role": "Participant" },
+    { "title": "Bombay Orthopaedic Society Ilizarov Course", "location": "Mumbai", "year": "2022", "role": "Participant" },
+    { "title": "Maharashtra Orthopaedic Association Master Class: Benign Tumours of Bone", "location": "Mumbai", "year": "2022", "role": "Participant" },
+    { "title": "Annual Conference of Indian Arthroplasty Association (IAACON)", "location": "Mumbai", "year": "2021", "role": "Delegate" },
+    { "title": "BOS Post Graduate Clinical Meeting", "location": "Mumbai", "year": "2021", "role": "Participant" },
+    { "title": "KEM PG Teaching Course", "location": "Mumbai", "year": "2021", "role": "Participant" },
+    { "title": "Basic Workshop in Research Methodology, Grant Medical College", "location": "Mumbai", "year": "2019", "role": "Participant" },
+    { "title": "J.J Trauma Course", "location": "Mumbai", "year": "2018", "role": "Participant" }
+  ],
+  "teachingExperience": [
+    "4 years of formal postgraduate teaching experience with MS Orthopaedics residents and DNB trainees in academic teaching hospitals.",
+    "Active Table Faculty for AO Foundation Basic and Advanced Fracture Management Courses for 3 years.",
+    "Regular faculty lead for weekly departmental academic seminars and monthly orthopaedic journal club discussions.",
+    "Undergraduate MBBS clinical bedside teaching and surgical skills mentoring at KIMS College and Hospital, Bhubaneswar."
+  ]
+}

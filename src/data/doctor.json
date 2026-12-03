@@ -1,0 +1,122 @@
+{
+  "name": "Dr. Shaswat Mishra",
+  "title": "MBBS, MS Orthopaedics",
+  "role": "Assistant Professor and Consultant",
+  "department": "Department of Orthopaedics",
+  "hospital": "KIMS College and Hospital",
+  "city": "Bhubaneswar",
+  "state": "Odisha",
+  "country": "India",
+  "address": "Patia, Bhubaneswar, Odisha, India",
+  "hospitalAddress": "Department of Orthopaedics, KIMS College and Hospital, Patia, Bhubaneswar, Odisha, India",
+  "email": "shaswatmishra1994@gmail.com",
+  "phones": ["+91 8104484295", "+91 8093680756"],
+  "portrait": "/images/dr-shaswat-portrait.jpg",
+  "hero": {
+    "eyebrow": "ORTHOPAEDIC SURGEON | JOINT REPLACEMENT SPECIALIST",
+    "heading": "Restoring Movement. Rebuilding Confidence.",
+    "description": "Dr. Shaswat Mishra is an Assistant Professor and Consultant Orthopaedic Surgeon at KIMS College and Hospital, Bhubaneswar. His clinical interests include hip and knee replacement, revision arthroplasty, complex trauma and advanced fracture management."
+  },
+  "overviewStats": [
+    {
+      "value": 24,
+      "suffix": "",
+      "label": "Peer-Reviewed Publications",
+      "detail": "Indexed national & international journals"
+    },
+    {
+      "value": 4,
+      "suffix": " Years",
+      "label": "Teaching Experience",
+      "detail": "MS Orthopaedics & DNB resident training"
+    },
+    {
+      "value": 3,
+      "suffix": " Years",
+      "label": "AO Trauma Table Faculty",
+      "detail": "Basic & Advanced fracture courses"
+    },
+    {
+      "value": 2.5,
+      "suffix": " Years",
+      "label": "Clinical Fellowship",
+      "detail": "P.D. Hinduja Hospital, Mumbai"
+    }
+  ],
+  "shortBio": "Dr. Shaswat Mishra (MBBS, MS Orthopaedics) serves as Assistant Professor and Consultant in the Department of Orthopaedics at KIMS College and Hospital, Bhubaneswar. After completing his postgraduate orthopaedic training at Grant Government Medical College & Sir J. J. Group of Hospitals, Mumbai, he completed a dedicated two-and-a-half-year Clinical and Research Fellowship in Complex Trauma and Arthroplasty at P.D. Hinduja Hospital and Research Centre, Mumbai.",
+  "fullBio": [
+    "Dr. Shaswat Mishra is an academic orthopaedic surgeon and joint replacement specialist practising in Bhubaneswar, Odisha. He currently holds the position of Assistant Professor and Consultant in the Department of Orthopaedics at KIMS College and Hospital, Bhubaneswar.",
+    "He completed his MBBS at Veer Surendra Sai Institute of Medical Sciences and Research (VSSIMSAR), Sambalpur University, Burla, Odisha, followed by his Master of Surgery (MS Orthopaedics) at Grant Government Medical College & Sir J. J. Group of Hospitals, Mumbai (MUHS), where he subsequently served as Senior Resident.",
+    "To deepen his subspecialty expertise, Dr. Mishra completed a Clinical and Research Fellowship in Complex Trauma and Arthroplasty at P.D. Hinduja Hospital and Research Centre, Mumbai from January 2023 to July 2025. He has also gained international clinical exposure as a Visiting Fellow in Revision Hip Replacement at Leeds General Infirmary, United Kingdom.",
+    "Alongside clinical care, Dr. Mishra is actively involved in postgraduate medical education, with four years of experience teaching MS Orthopaedic and DNB residents, conducting weekly academic meetings and monthly journal clubs, and serving as Table Faculty for AO Trauma Basic and Advanced courses."
+  ],
+  "experience": [
+    {
+      "period": "August 2025 – Present",
+      "role": "Assistant Professor and Consultant",
+      "department": "Department of Orthopaedics",
+      "institution": "KIMS College and Hospital, Bhubaneswar, Odisha",
+      "summary": "Clinical practice in primary and revision hip and knee arthroplasty, complex trauma, pelvi-acetabular surgery, and academic teaching of undergraduate and postgraduate orthopaedic trainees."
+    },
+    {
+      "period": "January 2023 – July 2025",
+      "role": "Clinical and Research Fellow in Complex Trauma and Arthroplasty",
+      "department": "Department of Orthopaedics",
+      "institution": "P.D. Hinduja Hospital and Research Centre, Mumbai",
+      "summary": "Focused subspecialty training in primary and revision hip and knee replacement, periprosthetic fractures, two-stage revision for prosthetic joint infection, complex peri-articular trauma, and clinical outcomes research."
+    },
+    {
+      "period": "October 2021 – October 2022",
+      "role": "Senior Resident",
+      "department": "Department of Orthopaedics",
+      "institution": "Grant Government Medical College & Sir J. J. Group of Hospitals, Mumbai",
+      "summary": "Managed high-volume acute orthopaedic trauma, fracture fixation, emergency surgical care, and clinical mentoring of MS Orthopaedic residents."
+    }
+  ],
+  "education": [
+    {
+      "period": "May 2018 – August 2021",
+      "degree": "MS Orthopaedics",
+      "institution": "Grant Government Medical College & Sir J. J. Group of Hospitals, Mumbai (MUHS)",
+      "location": "Maharashtra, India"
+    },
+    {
+      "period": "2011 – 2016",
+      "degree": "MBBS",
+      "institution": "Veer Surendra Sai Institute of Medical Science and Research (VSSIMSAR), Sambalpur University",
+      "location": "Burla, Sambalpur, Odisha, India"
+    }
+  ],
+  "qualificationsAndMemberships": [
+    "M.B.B.S., M.S. (Orthopaedics)",
+    "AO Trauma Basic and Advanced Course Table Faculty (3 Years)",
+    "ATLS (Advanced Trauma Life Support) Provider (2024)",
+    "Member – AO Trauma",
+    "Member – Bombay Orthopedic Society (BOS)",
+    "Member – Odisha Orthopedic Association (OOA)"
+  ],
+  "clinicalSkills": [
+    "Primary Unrestricted Kinematic Knee Replacement",
+    "Unicondylar Mobile Bearing Knee Replacement",
+    "Primary Dual Mobility Total Hip Replacement",
+    "Revision Hip and Knee Arthroplasty",
+    "Prosthetic Joint Infection of Hip and Knee (Two-Stage Revisions)",
+    "Primary Reverse Shoulder Arthroplasty",
+    "Complex Trauma including Pelvi-Acetabular Surgeries",
+    "Periprosthetic Fracture Fixations in Hip and Knee",
+    "Fractures of Upper and Lower Limb (Intra-articular, Comminuted, Non-unions, Limb Reconstruction)",
+    "Fracture-Related Infections (FRI)",
+    "Geriatric Fracture Fixation"
+  ],
+  "internationalExposure": {
+    "heading": "International Clinical Exposure",
+    "caption": "Visiting Fellow – Revision Hip Replacement, Leeds General Infirmary, United Kingdom.",
+    "description": "Visiting clinical exposure at Leeds General Infirmary in the United Kingdom provided direct observation of European revision hip arthroplasty protocols, complex acetabular and femoral reconstruction planning, and multidisciplinary infection management standards.",
+    "image": "/images/leeds-fellowship.jpg"
+  },
+  "consultationDetails": {
+    "institution": "KIMS College and Hospital, Bhubaneswar, Odisha",
+    "designation": "Assistant Professor & Consultant, Department of Orthopaedics",
+    "note": "Outpatient consultation timings and appointment slots are shared upon telephone inquiry or online appointment request."
+  }
+}

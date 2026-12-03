@@ -1,0 +1,65 @@
+[
+  {
+    "id": "portrait-official",
+    "category": "Professional Gallery",
+    "title": "Dr. Shaswat Mishra — Consultant Portrait",
+    "caption": "Dr. Shaswat Mishra, MBBS, MS Orthopaedics, Assistant Professor & Consultant, Department of Orthopaedics, KIMS College and Hospital, Bhubaneswar.",
+    "image": "/images/dr-shaswat-portrait.jpg",
+    "available": true,
+    "featured": false
+  },
+  {
+    "id": "hinduja-fellowship",
+    "category": "Professional Gallery",
+    "title": "Clinical Fellowship Completion — P.D. Hinduja Hospital, Mumbai",
+    "caption": "Receiving the Fellowship completion certificate in Complex Trauma & Joint Reconstruction from Dr. Vivek G. Shetty at P.D. Hinduja Hospital and Medical Research Centre, Mumbai (Jan 2023 – Jul 2025).",
+    "image": "/images/gallery/hinduja-fellowship.jpg",
+    "available": true,
+    "featured": false
+  },
+  {
+    "id": "leeds-fellowship",
+    "category": "International Fellowship",
+    "title": "Visiting Fellow — Leeds General Infirmary, UK",
+    "caption": "Visiting Fellow – Revision Hip Replacement, Leeds General Infirmary, United Kingdom.",
+    "image": "/images/leeds-fellowship.jpg",
+    "available": true,
+    "featured": true
+  },
+  {
+    "id": "ao-table-faculty",
+    "category": "Academic Activities",
+    "title": "AO Trauma Course — Table Faculty",
+    "caption": "Serving as Table Faculty for AO Trauma Basic and Advanced Principles of Fracture Management Courses (Mumbai, 2023 & 2024).",
+    "image": "/images/gallery/ao-table-faculty.jpg",
+    "available": true,
+    "featured": false
+  },
+  {
+    "id": "ishks-presentation",
+    "category": "Conference Presentations",
+    "title": "ISHKS National Conference Presentation",
+    "caption": "Scientific paper presentation on Unrestricted Kinematic TKR and CPAK knee phenotypes at the Indian Society of Hip and Knee Surgeons (ISHKS).",
+    "image": "/images/gallery/ishks-conference.jpg",
+    "available": true,
+    "featured": false
+  },
+  {
+    "id": "sicot-hungary",
+    "category": "Conference Presentations",
+    "title": "SICOT World Orthopaedic Congress, Hungary",
+    "caption": "International scientific presentations at the International Society of Orthopaedic Surgery and Traumatology (SICOT), Hungary (2021).",
+    "image": "/images/gallery/sicot-hungary.jpg",
+    "available": true,
+    "featured": false
+  },
+  {
+    "id": "kims-academic",
+    "category": "Academic Activities",
+    "title": "Departmental Academic Teaching & Journal Club",
+    "caption": "Postgraduate clinical teaching, weekly academic seminars, and monthly orthopaedic journal club discussions.",
+    "image": "/images/gallery/academic-teaching.jpg",
+    "available": true,
+    "featured": false
+  }
+]
